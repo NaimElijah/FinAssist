@@ -50,7 +50,7 @@
     <opentelemetry.version>1.67.0</opentelemetry.version>
     <!-- Not a literal Spring Cloud Gateway version: the BOM below pins
          spring-cloud-gateway.version to 5.0.4, which is what the starter dependency inherits. -->
-    <spring-cloud.version>2025.1.4</spring-cloud.version>
+    <spring-cloud.version>2026.0.0</spring-cloud.version>
   </properties>
 
   <dependencyManagement>
